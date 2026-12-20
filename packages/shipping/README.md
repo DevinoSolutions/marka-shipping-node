@@ -2,6 +2,8 @@
 
 **Marka Shipping**: the shipping SDKs from [Marka](https://joinmarka.com) in one package.
 
+> **Documentation:** [https://docs.joinmarka.com/docs/sdks/shipping](https://docs.joinmarka.com/docs/sdks/shipping) · [all Marka SDKs](https://docs.joinmarka.com/docs/sdks)
+
 | Carrier     | Standalone package                                                               | Here                                       |
 | ----------- | -------------------------------------------------------------------------------- | ------------------------------------------ |
 | Canada Post | [`@joinmarka/canada-post`](https://www.npmjs.com/package/@joinmarka/canada-post) | `canadaPost` namespace (and the top level) |
@@ -36,3 +38,5 @@ Test helpers: `import { createMockFetch } from "@joinmarka/shipping/testing"`.
 > Unofficial and community-maintained. Not affiliated with Canada Post or any carrier. Carrier names and marks belong to their owners.
 
 MIT licensed.
+
+Prefer not to write the integration yourself? Marka (https://joinmarka.com) is the hosted product from the same team.
