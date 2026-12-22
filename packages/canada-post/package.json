@@ -21,14 +21,16 @@
     "labels",
     "sdk",
     "typescript",
-    "marka"
+    "marka",
+    "api",
+    "nodejs"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DevinoSolutions/marka-shipping-node.git",
     "directory": "packages/canada-post"
   },
-  "homepage": "https://github.com/DevinoSolutions/marka-shipping-node/tree/main/packages/canada-post#readme",
+  "homepage": "https://docs.joinmarka.com/docs/sdks/canada-post",
   "bugs": {
     "url": "https://github.com/DevinoSolutions/marka-shipping-node/issues"
   },

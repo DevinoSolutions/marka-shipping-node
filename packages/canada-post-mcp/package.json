@@ -17,14 +17,19 @@
     "shipping",
     "shipping-labels",
     "tracking",
-    "marka"
+    "marka",
+    "mcp-server",
+    "api",
+    "typescript",
+    "nodejs",
+    "labels"
   ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/DevinoSolutions/marka-shipping-node.git",
     "directory": "packages/canada-post-mcp"
   },
-  "homepage": "https://github.com/DevinoSolutions/marka-shipping-node/tree/main/packages/canada-post-mcp#readme",
+  "homepage": "https://docs.joinmarka.com/docs/sdks/canada-post-mcp",
   "bugs": {
     "url": "https://github.com/DevinoSolutions/marka-shipping-node/issues"
   },

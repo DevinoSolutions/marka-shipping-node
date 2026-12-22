@@ -12,6 +12,8 @@ Shipping SDKs from [Marka](https://joinmarka.com). Each carrier ships as its own
 
 > **Not affiliated with Canada Post.** This is an independent, community-maintained SDK. "Canada Post" and related marks belong to Canada Post Corporation. Always check the [official documentation](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/default.jsf) for the authoritative behaviour of the API.
 
+> **Documentation:** [Canada Post](https://docs.joinmarka.com/docs/sdks/canada-post) · [Canada Post MCP](https://docs.joinmarka.com/docs/sdks/canada-post-mcp) · [Shipping](https://docs.joinmarka.com/docs/sdks/shipping) · [all Marka SDKs](https://docs.joinmarka.com/docs/sdks)
+
 - Typed, camelCase inputs and outputs mapped to and from Canada Post's XML. The parsed XML stays available on every response (`raw`) for fields the SDK does not map.
 - Follows Canada Post's `link` elements with the correct versioned media type.
 - Robust parsing: lists that arrive as one object or an array, numbers sent as strings, `<messages>` error bodies (even on HTTP 200).
@@ -355,6 +357,8 @@ Live sandbox smoke tests are opt-in and strictly read-only (quotes, discovery, t
 - [REST fundamentals](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/fundamentals.jsf)
 - [Rating](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/rating/default.jsf) · [Non-contract shipping](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/onestepshipping/default.jsf) · [Contract shipping](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/shippingmanifest/default.jsf) · [Tracking](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/tracking/default.jsf)
 - [Official code samples](https://www.canadapost.ca/cpo/mc/business/productsservices/developers/codesamples.jsf), [API throttle limits](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/throttlelimits.jsf), [release notes](https://www.canadapost-postescanada.ca/info/mc/business/productsservices/developers/services/versioning.jsf)
+
+Prefer not to write the integration yourself? Marka (https://joinmarka.com) is the hosted product from the same team.
 
 ## License
 

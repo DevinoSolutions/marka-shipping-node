@@ -6,6 +6,8 @@ REST/OAuth client. It lets an assistant quote, track and look up shipments, save
 whether the account can pay, find post offices and pickups, and, only when you opt in, create
 and void shipments, transmit manifests, book pickups and create return labels.
 
+> **Documentation:** [https://docs.joinmarka.com/docs/sdks/canada-post-mcp](https://docs.joinmarka.com/docs/sdks/canada-post-mcp) · [all Marka SDKs](https://docs.joinmarka.com/docs/sdks)
+
 - **Read tools** (20) are always on. They are free and change nothing.
 - **Write tools** (8) exist only when you enable them, only work through **preview then apply**,
   and refuse to run against a Production app unless you say so twice.
@@ -171,6 +173,8 @@ overwritten.
 The building blocks are exported: `createCanadaPostMcpServer({ config, client? })`,
 `loadConfigFromEnv`, `InMemoryPreviewStore`, `connectStdio`. See the
 [API documentation](https://github.com/DevinoSolutions/marka-shipping-node).
+
+Prefer not to write the integration yourself? Marka (https://joinmarka.com) is the hosted product from the same team.
 
 ## License
 
