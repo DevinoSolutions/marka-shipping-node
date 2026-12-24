@@ -178,8 +178,8 @@ jobs:
         run: |
           set -o pipefail
           if [ -n "$NPM_TOKEN" ]; then
-            NODE_AUTH_TOKEN="$NPM_TOKEN" npm publish "$TARBALL" --provenance --access public
+            NODE_AUTH_TOKEN="$NPM_TOKEN" npm publish "./$TARBALL" --provenance --access public
           else
             # No token configured: npm exchanges the GitHub OIDC identity for a short-lived publish credential.
-            npm publish "$TARBALL" --provenance --access public
+            npm publish "./$TARBALL" --provenance --access public
           fi
